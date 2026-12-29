@@ -1,2 +1,6 @@
 # CNPCs_Cobblemon_Custom_Textures
 First of all, I'd like to start with the fact I did not make this, it's the work of AI. I just upload this for those who might not access it. This addon makes CustomNPCs Unofficial able to load Cobblemon textures like shinies, or magikarp jump models. Cobblemon and CustomNPCs unofficial not included. This mod works with 1.21.1, tested w cobbleverse
+
+I noticed how CustomNPCs unofficial was able to load Cobblemon models, but when I tried to apply shiny or Magikarp Jump textures, it just kept the normal texture for each Pokemon. I was looking through both Cobblemon and CustomNPCs unofficial, to see if it's an easy fix I can solve myself, but I won't lie, I'm no programmer, and I didn't find anything relevant in either mods, that can fix it easily.
+Therefore I asked ChatGPT about it, which recommended making an addon, and it seemed to work just fine for my Cobbleverse map. Although the the entity doesn't show to be changed until you actually apply the skin, but it works nonethless. 
+All that being said, I don't plan to work on this mod any more, and I don't want to take credit for it whatsoever, anyone can use it for anything, I don't care, I really just uploaded it for those who might encounter the same issue, while building a map.
